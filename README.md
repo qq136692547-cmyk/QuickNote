@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/qq136692547-cmyk/QuickNote/releases"><img src="https://img.shields.io/badge/Release-v0.2.0-sky.svg?style=flat-square&logo=windows" alt="Release v0.2.0" /></a>
+  <a href="https://github.com/qq136692547-cmyk/QuickNote/releases"><img src="https://img.shields.io/badge/Release-v0.2.1-sky.svg?style=flat-square&logo=windows" alt="Release v0.2.1" /></a>
   <a href="https://anan.lat/#terms"><img src="https://img.shields.io/badge/License-Freemium%20%2F%20Commercial-blue.svg?style=flat-square" alt="License" /></a>
   <img src="https://img.shields.io/badge/Built%20with-Rust%20%2B%20Tauri%202.0-orange.svg?style=flat-square&logo=rust" alt="Rust + Tauri 2.0" />
   <img src="https://img.shields.io/badge/Vault-AES--256--GCM%20%2B%20Argon2id-003B57.svg?style=flat-square&logo=sqlite" alt="Encrypted SQLite" />
@@ -100,8 +100,8 @@ Read our systems architecture papers on [anan.lat/blog](https://anan.lat/blog/):
 
 Download pre-compiled Windows binaries from [GitHub Releases](https://github.com/qq136692547-cmyk/QuickNote/releases) or our Cloudflare Pages CDN mirror:
 
-- **[Download Portable Edition (.zip)](https://github.com/qq136692547-cmyk/QuickNote/releases/download/v0.2.0/QuickNote_v0.2.0_x64_Portable.zip)** ([CDN Mirror](https://anan.lat/downloads/QuickNote_v0.2.0_x64_Portable.zip)) — Extract and run immediately, zero registry writes.
-- **[Download Windows Installer (.exe)](https://github.com/qq136692547-cmyk/QuickNote/releases/download/v0.2.0/QuickNote_v0.2.0_x64_Installer.exe)** ([CDN Mirror](https://anan.lat/downloads/QuickNote_v0.2.0_x64_Installer.exe)) — Standard Windows setup wizard.
+- **[Download Portable Edition (.zip)](https://github.com/qq136692547-cmyk/QuickNote/releases/download/v0.2.1/QuickNote_v0.2.1_x64_Portable.zip)** ([CDN Mirror](https://anan.lat/downloads/QuickNote_v0.2.1_x64_Portable.zip)) — Extract and run immediately, zero registry writes.
+- **[Download Windows Installer (.exe)](https://github.com/qq136692547-cmyk/QuickNote/releases/download/v0.2.1/QuickNote_v0.2.1_x64_Installer.exe)** ([CDN Mirror](https://anan.lat/downloads/QuickNote_v0.2.1_x64_Installer.exe)) — Standard Windows setup wizard.
 - **[SHA256SUMS.txt](https://anan.lat/downloads/SHA256SUMS.txt)** — Verify binary integrity before execution.
 
 ---
