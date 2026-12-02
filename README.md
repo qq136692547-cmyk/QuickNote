@@ -87,11 +87,12 @@ Pro editions verify compact `QN-PRO-...` keys locally in **&lt;0.2ms** using `ed
 
 Read our systems architecture papers on [anan.lat/blog](https://anan.lat/blog/):
 
-1. **[Offline Ed25519 Software Licensing in Rust: Perpetual Ownership Without Call-Home DRM](https://anan.lat/blog/offline-ed25519-cryptographic-licensing-without-drm)** — Sub-0.2ms `ed25519-dalek` verification, canonical payloads, and honest threat modeling.
-2. **[Sub-2ms Local Search Across 10,000 Notes: SQLite FTS5, WAL Mode, and Encrypted Vault Isolation](https://anan.lat/blog/sqlite-fts5-sub-2ms-full-text-search-rust-tauri)** — Tuning `unicode61`, `prefix='2 3'`, BM25 ranking, and keeping AES-256-GCM secrets out of inverted indices.
-3. **[Why Rust + Tauri Beats Electron for Developer Scratchpads](https://anan.lat/blog/why-rust-tauri-beats-electron-for-scratchpads)** — Memory footprint (15MB vs 500MB RAM) and sub-50ms summon benchmarks on Windows 11.
-4. **[Building an Offline-First SQLite Vault with AES-256-GCM and Argon2id](https://anan.lat/blog/building-offline-first-sqlite-vault-aes-256-gcm)** — Authenticated encryption with AAD binding and `zeroize` memory scrubbing.
-5. **[Dual-Track AI Architecture: SenseNova 5-Key Gateway Load Balancing vs. Local BYOK](https://anan.lat/blog/dual-track-ai-sensenova-load-balancing-vs-byok)** — Resilient multi-key failover alongside zero-telemetry local Ollama/BYOK routing.
+1. **[QuickNote vs. Obsidian, Windows Sticky Notes &amp; Notion: Best Offline Windows Scratchpad (2026)](https://anan.lat/blog/best-offline-windows-scratchpad-for-developers-comparison)** — Honest 5-point comparison across RAM tax, global hotkey latency, AES-256-GCM vaulting, and lifetime vs. subscription ownership.
+2. **[Offline Ed25519 Software Licensing in Rust: Perpetual Ownership Without Call-Home DRM](https://anan.lat/blog/offline-ed25519-cryptographic-licensing-without-drm)** — Sub-0.2ms `ed25519-dalek` verification, canonical payloads, and honest threat modeling.
+3. **[Sub-2ms Local Search Across 10,000 Notes: SQLite FTS5, WAL Mode, and Encrypted Vault Isolation](https://anan.lat/blog/sqlite-fts5-sub-2ms-full-text-search-rust-tauri)** — Tuning `unicode61`, `prefix='2 3'`, BM25 ranking, and keeping AES-256-GCM secrets out of inverted indices.
+4. **[Why Rust + Tauri Beats Electron for Developer Scratchpads](https://anan.lat/blog/why-rust-tauri-beats-electron-for-scratchpads)** — Memory footprint (15MB vs 500MB RAM) and sub-50ms summon benchmarks on Windows 11.
+5. **[Building an Offline-First SQLite Vault with AES-256-GCM and Argon2id](https://anan.lat/blog/building-offline-first-sqlite-vault-aes-256-gcm)** — Authenticated encryption with AAD binding and `zeroize` memory scrubbing.
+6. **[Dual-Track AI Architecture: SenseNova 5-Key Gateway Load Balancing vs. Local BYOK](https://anan.lat/blog/dual-track-ai-sensenova-load-balancing-vs-byok)** — Resilient multi-key failover alongside zero-telemetry local Ollama/BYOK routing.
 
 ---
 
@@ -118,7 +119,7 @@ Download pre-compiled Windows binaries from [GitHub Releases](https://github.com
 - **Free Edition ($0)**: Up to 50 local notes, FTS5 instant search, `Ctrl+Shift+Q` global hotkey, floating pin window.
 - **Lifetime Pro ($29 one-time)**: Unlimited notes &amp; encrypted vaults, SenseNova 6.8 Flash 5-Key gateway, unlimited BYOK (SenseNova / DeepSeek / OpenAI / Ollama), Prompt Refiner &amp; Vision OCR, and offline Ed25519 activation on up to **3 personal devices**.
 
-👉 **[Get Lifetime Pro ($29) on Gumroad](https://dengli.gumroad.com/l/quicknote-pro)** — Use promo code **`PHHUNTER`** for **50% OFF** *(valid through Nov 30, 2026; 7-day 100% money-back guarantee)*.
+👉 **[Get Lifetime Pro ($29) on Gumroad](https://dengli.gumroad.com/l/quicknote-pro)** — One-time purchase, 7-day 100% money-back guarantee, offline activation on up to 3 devices.
 
 ---
 
