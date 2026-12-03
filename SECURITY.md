@@ -16,7 +16,7 @@ QuickNote was architected from day one under a strict **Zero-Telemetry, Offline-
    When you connect your personal DeepSeek or OpenAI API keys, they are stored locally with memory-safe masking. Outbound calls only connect directly to your specified endpoint.
 
 4. **Official AI Gateway Isolation**  
-   If you use our official DeepSeek channel, all requests pass through an enterprise-grade Cloudflare Worker proxy. Your requests are stateless, never written to disk, and protected by Cloudflare's global DDoS mitigation.
+   If you use our official managed cloud AI gateway, all requests pass through an enterprise-grade Cloudflare Worker proxy. Your requests are stateless, never written to disk, and protected by Cloudflare's global DDoS mitigation.
 
 ---
 
