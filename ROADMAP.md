@@ -10,7 +10,7 @@ We build in public and prioritize features based on developer community feedback
 - [x] **Global Hotkey Daemon**: System-wide `Ctrl+Shift+Q` listener with zero-stealing focus dismissal.
 - [x] **Local SQLite Engine**: Fast WAL-mode database with FTS5 instant full-text search.
 - [x] **Floating Acrylic Pin Card**: Keep temporary credentials, regex, or query templates pinned on top.
-- [x] **DeepSeek-V4.1 AI Integration**: Dual-track engine supporting official Cloudflare proxy + perpetual BYOK mode.
+- [x] **Dual-Track AI Integration**: Official 5-key load-balanced Cloudflare edge gateway + perpetual BYOK mode.
 - [x] **Offline Ed25519 Licensing**: Pure mathematical signature verification for Lifetime Pro.
 - [x] **Official Cloudflare Pages Landing Page**: High-performance CDN showcase at `quicknote-official.pages.dev`.
 
@@ -35,4 +35,4 @@ We build in public and prioritize features based on developer community feedback
 ## 💡 Have a Feature Request?
 
 Have an idea that would streamline your developer workflow?  
-Submit an idea on [GitHub Discussions](https://github.com/dengli/QuickNote/discussions) or open an issue!
+Submit an idea on [GitHub Discussions](https://github.com/qq136692547-cmyk/QuickNote/discussions) or open an issue!
