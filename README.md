@@ -14,7 +14,7 @@
   <a href="https://anan.lat/#terms"><img src="https://img.shields.io/badge/License-Freemium%20%2F%20Commercial-blue.svg?style=flat-square" alt="License" /></a>
   <img src="https://img.shields.io/badge/Built%20with-Rust%20%2B%20Tauri%202.0-orange.svg?style=flat-square&logo=rust" alt="Rust + Tauri 2.0" />
   <img src="https://img.shields.io/badge/Vault-AES--256--GCM%20%2B%20Argon2id-003B57.svg?style=flat-square&logo=sqlite" alt="Encrypted SQLite" />
-  <img src="https://img.shields.io/badge/AI%20Gateway-SenseNova%206.8%20%2B%20BYOK-indigo.svg?style=flat-square" alt="SenseNova 6.8 + BYOK" />
+  <img src="https://img.shields.io/badge/AI%20Gateway-Managed%20Edge%20%2B%20BYOK-indigo.svg?style=flat-square" alt="Managed Edge AI + BYOK" />
   <a href="https://anan.lat"><img src="https://img.shields.io/badge/Website-anan.lat-emerald.svg?style=flat-square&logo=cloudflare" alt="Website" /></a>
   <a href="https://www.producthunt.com/products/quicknote-5"><img src="https://img.shields.io/badge/Product%20Hunt-QuickNote-DA552F.svg?style=flat-square&logo=producthunt" alt="Product Hunt" /></a>
   <a href="https://dengli.gumroad.com/l/quicknote-pro"><img src="https://img.shields.io/badge/Gumroad-Lifetime%20Pro%20%2429-FF90E8.svg?style=flat-square&logo=gumroad" alt="Gumroad" /></a>
@@ -58,8 +58,8 @@ Pin critical API endpoints, SQL query templates, or meeting action items directl
 
 ### 🤖 Dual-Track AI Engine (No SaaS Hostage)
 Never worry about losing your AI workflow if a cloud service hiccups:
-- **Official Cloud Gateway**: Built-in **SenseNova 6.8 Flash** with 5-account round-robin load balancing and automatic 429 failover retry via Cloudflare Workers.
-- **BYOK (Bring Your Own Key) Freedom**: Enter your own **SenseNova, DeepSeek, OpenAI**, or local **Ollama** endpoint (`http://localhost:11434/v1`) for **unlimited, uncapped lifetime usage**.
+- **Official Cloud Gateway**: Built-in **high-speed managed AI gateway** with 5-account round-robin load balancing and automatic 429 failover retry via Cloudflare Workers.
+- **BYOK (Bring Your Own Key) Freedom**: Enter your own **OpenAI-compatible API endpoint** (OpenAI, DeepSeek, Anthropic-compatible gateways) or local **Ollama** (`http://localhost:11434/v1`) for **unlimited, uncapped lifetime usage**.
 
 ### ✨ 1-Click System Prompt Refiner &amp; Vision OCR
 Turn raw thoughts into structured System Prompts (**Role**, **Task**, **Constraints**), or drop screenshots of code and tables for clean Markdown/SQL extraction.
@@ -77,7 +77,7 @@ Pro editions verify compact `QN-PRO-...` keys locally in **&lt;0.2ms** using `ed
 | **Memory Footprint** | **~15–25 MB RAM** | 350 MB – 1.2 GB | ~90 MB | 450 MB – 1.5 GB |
 | **Local Encryption** | **AES-256-GCM + Argon2id** | Cloud-dependent / plugins | Cloud synced | Varies |
 | **Local FTS5 Search** | **1.8ms (10k notes, WAL)** | Varies | Basic | Heavy |
-| **AI Engine** | **SenseNova 5-Key + BYOK** | Paid add-on | None | Paid add-on |
+| **AI Engine** | **5-Key Edge Gateway + BYOK** | Paid add-on | None | Paid add-on |
 | **License Verification** | **Offline Ed25519 (&lt;0.2ms)** | Online SaaS | Account-tied | Online DRM |
 | **Pricing Model** | **Free (50 notes) / $29 Lifetime** | $10–$20/mo subscription | Free (Barebones) | Recurring SaaS |
 
@@ -92,7 +92,7 @@ Read our systems architecture papers on [anan.lat/blog](https://anan.lat/blog/):
 3. **[Sub-2ms Local Search Across 10,000 Notes: SQLite FTS5, WAL Mode, and Encrypted Vault Isolation](https://anan.lat/blog/sqlite-fts5-sub-2ms-full-text-search-rust-tauri)** — Tuning `unicode61`, `prefix='2 3'`, BM25 ranking, and keeping AES-256-GCM secrets out of inverted indices.
 4. **[Why Rust + Tauri Beats Electron for Developer Scratchpads](https://anan.lat/blog/why-rust-tauri-beats-electron-for-scratchpads)** — Memory footprint (15MB vs 500MB RAM) and sub-50ms summon benchmarks on Windows 11.
 5. **[Building an Offline-First SQLite Vault with AES-256-GCM and Argon2id](https://anan.lat/blog/building-offline-first-sqlite-vault-aes-256-gcm)** — Authenticated encryption with AAD binding and `zeroize` memory scrubbing.
-6. **[Dual-Track AI Architecture: SenseNova 5-Key Gateway Load Balancing vs. Local BYOK](https://anan.lat/blog/dual-track-ai-sensenova-load-balancing-vs-byok)** — Resilient multi-key failover alongside zero-telemetry local Ollama/BYOK routing.
+6. **[Dual-Track AI Architecture: Managed 5-Key Edge Gateway Load Balancing vs. Local BYOK](https://anan.lat/blog/dual-track-ai-edge-gateway-load-balancing-vs-byok)** — Resilient multi-key failover alongside zero-telemetry local Ollama/BYOK routing.
 
 ---
 
@@ -117,7 +117,7 @@ Download pre-compiled Windows binaries from [GitHub Releases](https://github.com
 ## 💎 Pricing &amp; Lifetime Pro
 
 - **Free Edition ($0)**: Up to 50 local notes, FTS5 instant search, `Ctrl+Shift+Q` global hotkey, floating pin window.
-- **Lifetime Pro ($29 one-time)**: Unlimited notes &amp; encrypted vaults, SenseNova 6.8 Flash 5-Key gateway, unlimited BYOK (SenseNova / DeepSeek / OpenAI / Ollama), Prompt Refiner &amp; Vision OCR, and offline Ed25519 activation on up to **3 personal devices**.
+- **Lifetime Pro ($29 one-time)**: Unlimited notes &amp; encrypted vaults, official 5-Key load-balanced AI gateway, unlimited BYOK (OpenAI-compatible / DeepSeek / Ollama), Prompt Refiner &amp; Vision OCR, and offline Ed25519 activation on up to **3 personal devices**.
 
 👉 **[Get Lifetime Pro ($29) on Gumroad](https://dengli.gumroad.com/l/quicknote-pro)** — One-time purchase, 7-day 100% money-back guarantee, offline activation on up to 3 devices.
 
