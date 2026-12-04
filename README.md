@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/qq136692547-cmyk/QuickNote/releases"><img src="https://img.shields.io/badge/Release-v0.2.2-sky.svg?style=flat-square&logo=windows" alt="Release v0.2.2" /></a>
+  <a href="https://github.com/qq136692547-cmyk/QuickNote/releases"><img src="https://img.shields.io/badge/Release-v0.2.3-sky.svg?style=flat-square&logo=windows" alt="Release v0.2.3" /></a>
   <a href="https://anan.lat/#terms"><img src="https://img.shields.io/badge/License-Freemium%20%2F%20Commercial-blue.svg?style=flat-square" alt="License" /></a>
   <img src="https://img.shields.io/badge/Built%20with-Rust%20%2B%20Tauri%202.0-orange.svg?style=flat-square&logo=rust" alt="Rust + Tauri 2.0" />
   <img src="https://img.shields.io/badge/Vault-AES--256--GCM%20%2B%20Argon2id-003B57.svg?style=flat-square&logo=sqlite" alt="Encrypted SQLite" />
@@ -53,13 +53,15 @@ Slides out immediately over full-screen IDEs (VS Code, Cursor), debuggers, or te
 ### 🔒 100% Offline-First Encrypted SQLite Vault
 Zero accounts required. Zero telemetry pings. Sensitive vaults (`card`, `account`, `api`) are encrypted locally with **AES-256-GCM + Argon2id**, memory-scrubbed with Rust `zeroize`, and strictly isolated from the plaintext **FTS5** full-text search index (**1.8ms** median search across 10,000 notes in WAL mode).
 
-### 📌 Always-on-Top Floating Pin Card
-Pin critical API endpoints, SQL query templates, or meeting action items directly over your workspace while coding.
+### 📌 Always-on-Top Workspace &amp; Independent Desktop Sticky Notes (New in v0.2.3)
+- **Main Window Always-on-Top (`Alt+T`) + Blur-Translucent Ghost Mode**: Keep QuickNote pinned above IDEs with optional unfocused translucency (hover instantly restores 100% clarity).
+- **Independent Floating Sticky Windows (`Alt+S`)**: Pop individual prompts, API configs, or masked payment cards into draggable always-on-top desktop sticky notes with privacy blur, fold-to-bar, and automatic closure upon vault lock.
+- **Geek Sky-Cyan Dark &amp; Paper Light Themes**: Toggle dark, light, or system theme seamlessly across main window, quick capture, and sticky windows.
 
-### 🤖 Dual-Track AI Engine (No SaaS Hostage)
+### 🤖 Dual-Track AI Engine + 1-Click Model Discovery
 Never worry about losing your AI workflow if a cloud service hiccups:
 - **Official Cloud Gateway**: Built-in **high-speed managed AI gateway** with 5-account round-robin load balancing and automatic 429 failover retry via Cloudflare Workers.
-- **BYOK (Bring Your Own Key) Freedom**: Enter your own **OpenAI-compatible API endpoint** (OpenAI, DeepSeek, Anthropic-compatible gateways) or local **Ollama** (`http://localhost:11434/v1`) for **unlimited, uncapped lifetime usage**.
+- **BYOK (Bring Your Own Key) Freedom**: Enter your own **OpenAI-compatible API endpoint** or local **Ollama** (`http://localhost:11434/v1`) with **1-click `/v1/models` fetching**, multi-key rotation, and **unlimited lifetime usage**.
 
 ### ✨ 1-Click System Prompt Refiner &amp; Vision OCR
 Turn raw thoughts into structured System Prompts (**Role**, **Task**, **Constraints**), or drop screenshots of code and tables for clean Markdown/SQL extraction.
@@ -100,8 +102,8 @@ Read our systems architecture papers on [anan.lat/blog](https://anan.lat/blog/):
 
 Download pre-compiled Windows binaries from [GitHub Releases](https://github.com/qq136692547-cmyk/QuickNote/releases) or our Cloudflare Pages CDN mirror:
 
-- **[Download Portable Edition (.zip)](https://github.com/qq136692547-cmyk/QuickNote/releases/download/v0.2.2/QuickNote_v0.2.2_x64_Portable.zip)** ([CDN Mirror](https://anan.lat/downloads/QuickNote_v0.2.2_x64_Portable.zip)) — Extract and run immediately, zero registry writes.
-- **[Download Windows Installer (.exe)](https://github.com/qq136692547-cmyk/QuickNote/releases/download/v0.2.2/QuickNote_v0.2.2_x64_Installer.exe)** ([CDN Mirror](https://anan.lat/downloads/QuickNote_v0.2.2_x64_Installer.exe)) — Standard Windows setup wizard.
+- **[Download Portable Edition (.zip)](https://github.com/qq136692547-cmyk/QuickNote/releases/download/v0.2.3/QuickNote_v0.2.3_x64_Portable.zip)** ([CDN Mirror](https://anan.lat/downloads/QuickNote_v0.2.3_x64_Portable.zip)) — Extract and run immediately, zero registry writes.
+- **[Download Windows Installer (.exe)](https://github.com/qq136692547-cmyk/QuickNote/releases/download/v0.2.3/QuickNote_v0.2.3_x64_Installer.exe)** ([CDN Mirror](https://anan.lat/downloads/QuickNote_v0.2.3_x64_Installer.exe)) — Standard Windows setup wizard.
 - **[SHA256SUMS.txt](https://anan.lat/downloads/SHA256SUMS.txt)** — Verify binary integrity before execution.
 
 ---

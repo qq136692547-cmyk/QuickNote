@@ -1,0 +1,2 @@
+f45a5bb7d10b947a233304c05a41ebf84a76f93cfc2edf783d72c839173c0c85  QuickNote_v0.2.3_x64_Installer.exe
+909b75a1787d698fe88786576cefea80de6df34436eed5611abf3520355dacc1  QuickNote_v0.2.3_x64_Portable.zip
