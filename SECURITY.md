@@ -24,8 +24,8 @@ QuickNote was architected from day one under a strict **Zero-Telemetry, Offline-
 
 | Version | Supported | Security Updates |
 | :--- | :---: | :---: |
-| `v0.1.x` | ✅ | Active |
-| `< v0.1.0` | ❌ | End of Life |
+| `v0.2.5` | ✅ | Active |
+| `< v0.2.5` | ❌ | End of Life |
 
 ---
 
@@ -34,7 +34,7 @@ QuickNote was architected from day one under a strict **Zero-Telemetry, Offline-
 If you discover a security vulnerability within QuickNote:
 
 - **Please do NOT open a public GitHub issue.**
-- Send an encrypted or direct email to: **[security@quicknote.dev](mailto:security@quicknote.dev)** (or `support@quicknote.dev`).
+- Send an encrypted or direct email to: **[security@anan.lat](mailto:security@anan.lat)** (or `support@anan.lat`).
 - Include detailed steps to reproduce the issue and affected platform specifications.
 - We pledge to acknowledge your submission within **24 hours** and provide a patch within **72 hours** for any critical vulnerability.
 
